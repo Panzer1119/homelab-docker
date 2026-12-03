@@ -1,7 +1,7 @@
 ---
 services:
   adguardhome-sync:
-    image: ghcr.io/linuxserver/adguardhome-sync:version-v0.9.6@sha256:8716e594600311d8c0b420669e87c468ae3641d7d29f0d078943816cb74ad59a
+    image: ghcr.io/linuxserver/adguardhome-sync:version-v0.10.2@sha256:b52c7d9d8ee947368362c32f03c1e73674de7ced7cbdd51e882aa69df90e3e50
     container_name: adguardhome-sync
     hostname: adguardhome-sync
     env_file:
