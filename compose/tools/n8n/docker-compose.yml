@@ -1,7 +1,7 @@
 ---
 services:
   sandbox-certs:
-    image: ghcr.io/n8n-io/n8n-sandbox-service-api:1.13.0@sha256:fc4912f9023ac46ec58fd6cc30d5dae8bddd3b4589cf8d5d6d58db7417a12385
+    image: ghcr.io/n8n-io/n8n-sandbox-service-api:1.17.0@sha256:0c94af9268ae39733de2f384c2cd2b40b39f04ed2fbbcbb3db3894c23aba1f7e
     user: "0:0"
     entrypoint: [ "sh", "-c" ]
     command:
@@ -18,7 +18,7 @@ services:
       service: logging-gelf
 
   sandbox-api:
-    image: ghcr.io/n8n-io/n8n-sandbox-service-api:1.13.0@sha256:fc4912f9023ac46ec58fd6cc30d5dae8bddd3b4589cf8d5d6d58db7417a12385
+    image: ghcr.io/n8n-io/n8n-sandbox-service-api:1.17.0@sha256:0c94af9268ae39733de2f384c2cd2b40b39f04ed2fbbcbb3db3894c23aba1f7e
     depends_on:
       sandbox-certs:
         condition: service_completed_successfully
