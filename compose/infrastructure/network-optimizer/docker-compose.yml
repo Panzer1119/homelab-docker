@@ -28,7 +28,7 @@ services:
   # Network Optimizer Speed Test - customized OpenSpeedTest that sends results to Network Optimizer
   # Requires HOST_IP or HOST_NAME to be set in network-optimizer-speedtest.env for result reporting
   network-optimizer-speedtest:
-    image: ghcr.io/ozark-connect/speedtest:2.10.7@sha256:49b32cc2873b52a9f8b7321dfbdb1a79f9da0c4f56bade29917701590b80d4bf
+    image: ghcr.io/ozark-connect/speedtest:2.11.7@sha256:a58e97d3d127eb11c0547c3cb895ce1c69dd05d7814a761650aa3f6b97f30f61
     container_name: network-optimizer-speedtest
     hostname: network-optimizer-speedtest
     sysctls:
