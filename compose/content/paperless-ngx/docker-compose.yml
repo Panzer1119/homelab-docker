@@ -79,7 +79,7 @@ services:
       service: logging-gelf
 
   paperless-ai:
-    image: clusterzx/paperless-ai:3.0.9@sha256:2b65888163fd59716f1c8285b31c5bd0b30c9c3c192c42b516688e3887d4ba60
+    image: clusterzx/paperless-ai:4.9.1@sha256:465869dd1a2803cbae9da8f383d903c2a4f30fcebffc470abbfdd612ecae9359
     container_name: paperless-ai
     hostname: paperless-ai
     depends_on:
