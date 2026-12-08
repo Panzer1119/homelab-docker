@@ -102,7 +102,7 @@ services:
       service: logging-gelf
 
   runners:
-    image: ghcr.io/n8n-io/runners:3.5.4@sha256:5c8e45754d04e6ebc72192d43b3a7bd48223d085c027b64ad243dbbcf7633af3
+    image: ghcr.io/n8n-io/runners:3.6.0@sha256:1013d6a2271602e0501d9a5b1c5c7107efb116855ec8ba10c82200d3a42164fc
     depends_on:
       - n8n
     environment:
