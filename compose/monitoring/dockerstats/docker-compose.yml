@@ -1,7 +1,7 @@
 ---
 services:
   dockerstats:
-    image: drakonis96/dockerstats:v0.9.21@sha256:c87422af305dec71bacf0185264cd34d34892950b8c505e912c2d1e561fea69a
+    image: drakonis96/dockerstats:v0.9.22@sha256:73bc008eb01447b6ca5bb9d723a552816a6c9dc27d55c3b42c703ffa9bf6166a
     container_name: docker-stats
     hostname: docker-stats
     env_file: dockerstats.env
