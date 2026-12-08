@@ -77,7 +77,7 @@ services:
       service: logging-gelf
 
   n8n:
-    image: ghcr.io/n8n-io/n8n:3.5.4@sha256:711ef4abc9c40831af146ee4ee462761af299e24b204d05544f1f95acb325da2
+    image: ghcr.io/n8n-io/n8n:3.6.0@sha256:6e7c9eea59389c901c62f32fa1ff7485bf111d5d197d787ec4c4e82aa0575a3d
     environment:
       # ...your existing N8N_ENABLED_MODULES, N8N_INSTANCE_AI_* settings stay as they are
       DB_TYPE: postgresdb
