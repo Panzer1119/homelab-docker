@@ -13,8 +13,7 @@
     ":separateMultipleMajorReleases",
     ":skipStatusChecks",
     ":prHourlyLimitNone",
-    "group:recommended",
-    "schedule:daily"
+    "group:recommended"
   ],
   "labels": [
     "renovate"
