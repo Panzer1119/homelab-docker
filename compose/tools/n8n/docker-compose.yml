@@ -47,7 +47,7 @@ services:
       service: logging-gelf
 
   sandbox-runner-1:
-    image: ghcr.io/n8n-io/n8n-sandbox-service-runner-dind:1.17.0@sha256:529655d68d9adc072d12c3b0d45ed5b171af515f49a6400d8cfbb9ca4872c8ed
+    image: ghcr.io/n8n-io/n8n-sandbox-service-runner-dind:1.18.1@sha256:de9d77c3438900c35a77399b43fd788a28c8015caf9c6f3ba26bd9afc0d1c08f
     privileged: true
     depends_on:
       sandbox-api:
