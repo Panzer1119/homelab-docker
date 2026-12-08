@@ -148,6 +148,14 @@
           "!ghcr.io/linuxserver/radarr",
           "!ghcr.io/linuxserver/sonarr"
       ]
+    },
+    {
+      "description": "Automerge Chrome image updates",
+      "matchPackageNames": [
+        "chromedp/headless-shell",
+        "ghcr.io/karakeep-app/karakeep-chrome"
+      ],
+      "automerge": true
     }
   ],
   "separateMinorPatch": true,
