@@ -1,7 +1,7 @@
 ---
 services:
   proxmox-mcp:
-    image: ghcr.io/ry-ops/proxmox-mcp-server:3.1.2
+    image: ghcr.io/ry-ops/proxmox-mcp-server:3.1.2@sha256:ebddd4f0116be0d2bc4823daae8c5a06a7fd1574761f419e8f38bc9009a318b2
     container_name: proxmox-mcp
     hostname: proxmox-mcp
     command: ["proxmox-mcp-server-http"]
