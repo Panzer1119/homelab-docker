@@ -15,4 +15,5 @@ Tools that support other services or are useful in general
 - [n8n](./n8n/README.md)
 - [FlareSolverr](./flaresolverr/README.md)
 - [Open WebUI](./open-webui/README.md)
+- [Proxmox MCP](./proxmox-mcp/README.md)
 - [YouTube Liked Sync](./youtube-liked-sync/README.md)
