@@ -15,7 +15,7 @@ volumes:
 
 services:
   check-mk-raw:
-    image: checkmk/check-mk-raw:2.4.0-latest@sha256:e1106f40c3df45e788a95de9ba1ba00fac8158a01fcf8cc5838a2123c49a5962
+    image: checkmk/check-mk-raw:2.4.0-latest@sha256:c103d8f6b87f849d29030bf230553d7afc4acde2e573e8f8ade02046547de36d
     container_name: check-mk-raw
     hostname: check-mk-raw
     volumes:
