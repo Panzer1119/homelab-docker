@@ -1,7 +1,7 @@
 ---
 services:
   speedtest-tracker:
-    image: ghcr.io/linuxserver/speedtest-tracker:version-v1.15.3@sha256:a62b3c8c14a34be43512085dae5a40b1193bdaa92ed7e73486c22a557802bf7c
+    image: ghcr.io/linuxserver/speedtest-tracker:version-v1.15.3@sha256:60bc15f1b022a47571999bc139d0bf2c842ea98b60f227f274ba3cc6c21adc23
     container_name: speedtest-tracker
     hostname: speedtest-tracker
     depends_on:
