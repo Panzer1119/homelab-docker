@@ -1,7 +1,7 @@
 ---
 services:
   databasus:
-    image: databasus/databasus:v3.79.0@sha256:2e244f1b6777c2e09163493be4ffd9ddef9d108180529f2f1eb87eb366e9e8a6
+    image: databasus/databasus:v3.88.0@sha256:899315a7f0ba46df294956c4a85ddb8efbeeac0c600647e26b80d6139cc659ad
     container_name: databasus
     hostname: databasus
     volumes:
