@@ -1,7 +1,7 @@
 ---
 services:
   tubearchivist:
-    image: bbilly1/tubearchivist:v0.5.12@sha256:ba1c846ddd0c6fdd0f040727129d2466e03b7a0c26499223839d450c7586ac09
+    image: bbilly1/tubearchivist:v0.6.1@sha256:f316baf5263588f47f63343e9145c59c59c1b37489249c2c303f5ea8c430a9e6
     container_name: tubearchivist
     hostname: tubearchivist
     depends_on:
