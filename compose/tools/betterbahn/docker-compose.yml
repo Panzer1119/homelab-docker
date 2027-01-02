@@ -1,7 +1,7 @@
 ---
 services:
   betterbahn:
-    image: ghcr.io/betterbahn/betterbahn:latest@sha256:6e69e75ae7d4fd4dc7c574642580beaf23866025660d6e3f430f6069c4fc2265
+    image: ghcr.io/betterbahn/betterbahn:latest@sha256:a3c43413ea9a7fd0e0fbe60b35252e6364fedab066b9f8e0f378ae4cb820b292
     container_name: betterbahn
     hostname: betterbahn
     environment:
